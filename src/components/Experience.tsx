@@ -3,9 +3,61 @@ import React, { useState } from "react";
 
 const experiences = [
   {
+    role: "Software Engineer & Lead Trainer",
+    company: "Ngong Road Children's Foundation",
+    period: "August 2026 – December 2026",
+    type: "On-site · Nairobi",
+    tech: ["WordPress", "Laravel", "Salesforce", "Stripe", "IntaSend"],
+    current: true,
+    achievements: [
+      {
+        title: "Sponsor Student Portals",
+        desc: "Improving and maintaining the WordPress sponsor student portal, and helping build a new Laravel portal that pulls data from Salesforce through its APIs.",
+      },
+      {
+        title: "Payments & Reconciliation",
+        desc: "Working on Stripe and IntaSend payments, including reconciling donations and transactions in Stripe.",
+      },
+      {
+        title: "IT & Systems Support",
+        desc: "Providing IT and systems support, and maintaining the organisation's existing software.",
+      },
+      {
+        title: "STEM & Robotics",
+        desc: "Leading STEM and robotics training.",
+      },
+    ],
+  },
+  {
+    role: "Software Developer & Technical Mentor",
+    company: "Circular Innovation Hub",
+    period: "April 2026 – August 2026",
+    type: "On-site · Nairobi",
+    tech: ["React", "Next.js", "Payload CMS", "Docker", "GitLab"],
+    current: false,
+    achievements: [
+      {
+        title: "End-to-end Delivery",
+        desc: "Led the design, frontend architecture, and deployment of a regional technology workshop platform.",
+      },
+      {
+        title: "Frontend Engineering",
+        desc: "Built the primary web presence and content management system with responsive React components on a Next.js backend layer (Payload CMS).",
+      },
+      {
+        title: "Infrastructure & DevOps",
+        desc: "Managed servers, ran containerised Docker deployments, shipped updates through GitLab pipelines, and added performance tracking.",
+      },
+      {
+        title: "Collaboration",
+        desc: "Partnered with product stakeholders on accessible interfaces and provided technical guidance on application reliability.",
+      },
+    ],
+  },
+  {
     role: "Software Developer",
     company: "Lido Nation Foundation",
-    period: "April 2025 – March 2026",
+    period: "April 2024 – December 2026",
     type: "Hybrid · Nairobi",
     tech: ["PHP", "Laravel", "React", "PostgreSQL", "Docker", "GitLab"],
     current: true,
@@ -31,8 +83,8 @@ const experiences = [
         desc: "Spearheaded the Lido Impact donation platform, designing a seamless workflow for cryptocurrency holders to donate to charitable causes.",
       },
       {
-        title: "Mentorship & Community",
-        desc: "Mentored volunteer developers at the Blockchain Centre Nairobi on blockchain architecture, code review practices, and professional development.",
+        title: "Testing & Mentorship",
+        desc: "Wrote end-to-end tests, reviewed code, and trained and mentored incoming volunteer developers.",
       },
     ],
   },
@@ -52,10 +104,14 @@ const experiences = [
         title: "Hybrid Architecture",
         desc: "Implemented a component-based system merging WordPress CMS with a React-based application layer for improved developer experience.",
       },
+      {
+        title: "API Integration",
+        desc: "Connected frontend views to secure REST APIs for reliable data flow.",
+      },
     ],
   },
   {
-    role: "Software Developer",
+    role: "Software Developer (Intern)",
     company: "Ngong Road Children's Foundation",
     period: "January 2025 – April 2025",
     type: "Full-time · On-site · Nairobi",
@@ -71,6 +127,10 @@ const experiences = [
         desc: "Conducted performance audits and debugging to ensure 99.9% uptime for the foundation's primary web assets.",
       },
       {
+        title: "Secure Integrations",
+        desc: "Managed secure data sync across Salesforce, custom databases, and external web forms.",
+      },
+      {
         title: "Cross-functional Collaboration",
         desc: "Partnered with mission teams to implement technical solutions that streamlined donor-student communication workflows.",
       },
@@ -79,7 +139,7 @@ const experiences = [
   {
     role: "Software Developer & CTO",
     company: "Sigma Africa Accelerate",
-    period: "September 2024 – March 2025",
+    period: "September 2023 – May 2026",
     type: "Remote",
     tech: ["Laravel", "React", "PostgreSQL", "Vercel", "GitHub"],
     current: false,
@@ -115,7 +175,7 @@ const Experience: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm text-muted max-w-sm leading-relaxed md:text-right">
-            Four roles across blockchain infrastructure, nonprofits, community
+            Six roles across blockchain infrastructure, nonprofits, community
             platforms, and education.
           </p>
         </div>

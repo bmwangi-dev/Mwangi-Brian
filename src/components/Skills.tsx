@@ -12,6 +12,13 @@ const skillDomains = [
       "REST APIs",
       "Redis",
       "GraphQL",
+      "Node.js",
+      "Express",
+      "Python (Flask)",
+      "MongoDB",
+      "Microservices",
+      "JSON Schema",
+      "JWT",
     ],
   },
   {
@@ -24,6 +31,9 @@ const skillDomains = [
       "HTML/CSS",
       "Tailwind CSS",
       "Vite",
+      "Redux",
+      "Context API",
+      "Accessibility (a11y)",
     ],
   },
   {
@@ -35,6 +45,8 @@ const skillDomains = [
       "Linux",
       "CI/CD Pipelines",
       "WordPress",
+      "Payload CMS",
+      "Server Management",
     ],
   },
   {
@@ -100,6 +112,12 @@ const Skills: React.FC = () => {
             "Code Review",
             "Technical Writing",
             "System Design",
+            "Playwright",
+            "Jest",
+            "PEST",
+            "Stripe",
+            "IntaSend",
+            "Google Workspace",
           ].map((item) => (
             <span key={item} className="tech-tag">
               {item}

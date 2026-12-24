@@ -13,6 +13,7 @@ const Navbar: React.FC = () => {
 
     const navLinks = [
         { href: '#work', label: 'Work' },
+        { href: '#stem', label: 'STEM Lab' },
         { href: '#experience', label: 'Experience' },
         { href: '#skills', label: 'Skills' },
         { href: '#community', label: 'Community' },

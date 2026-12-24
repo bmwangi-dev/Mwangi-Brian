@@ -1,9 +1,45 @@
 // components/Work.tsx
-import React from "react";
+import React, { useState } from "react";
+
+const filters = ["All", "Products", "Websites"];
 
 const projects = [
   {
+    id: 8,
+    kind: "Products",
+    category: "Developer Tool",
+    title: "Peel",
+    description:
+      "A private file toolkit that compresses, converts, and edits images and PDFs entirely in the browser — nothing is ever uploaded.",
+    tech: ["JavaScript", "Vite", "pdf-lib", "Cloudflare"],
+    link: "https://peelfiles.pages.dev/",
+    image: "/assets/peel.webp",
+  },
+  {
+    id: 9,
+    kind: "Websites",
+    category: "Landscaping & Gardening",
+    title: "Do-Good Landscaping",
+    description:
+      "A website for a Nairobi landscaping business, with a guided free-quote request and one-tap WhatsApp contact.",
+    tech: ["Website", "Quote Requests", "WhatsApp"],
+    link: "https://do-goodlandscaping.com/",
+    image: "/assets/dogood.webp",
+  },
+  {
+    id: 10,
+    kind: "Websites",
+    category: "Heavy Equipment Hire",
+    title: "Javedi Transport Solutions",
+    description:
+      "A website for a heavy-equipment hire and transport company in Kajiado, showcasing the fleet and taking quote requests.",
+    tech: ["Website", "Fleet Showcase", "Quote Requests"],
+    link: "https://javeditransportsolutions.com/",
+    image: "/assets/javedi.webp",
+  },
+  {
     id: 1,
+    kind: "Products",
     category: "Blockchain Infrastructure",
     title: "Catalyst Explorer",
     description:
@@ -14,6 +50,7 @@ const projects = [
   },
   {
     id: 2,
+    kind: "Products",
     category: "Governance",
     title: "1694.io",
     description:
@@ -24,6 +61,7 @@ const projects = [
   },
   {
     id: 3,
+    kind: "Websites",
     category: "Community Platform",
     title: "Blockchain Centre NBO",
     description:
@@ -34,6 +72,7 @@ const projects = [
   },
   {
     id: 4,
+    kind: "Websites",
     category: "Social Connection",
     title: "2connect Initiative",
     description:
@@ -44,6 +83,7 @@ const projects = [
   },
   {
     id: 5,
+    kind: "Websites",
     category: "Tourism & Travel",
     title: "Bliss Edge Tours & Safaris",
     description:
@@ -54,6 +94,7 @@ const projects = [
   },
   {
     id: 6,
+    kind: "Websites",
     category: "Education & Mentorship",
     title: "Sigma Africa Accelerate",
     description:
@@ -62,19 +103,11 @@ const projects = [
     link: "https://www-sigmaafrica-io.vercel.app/",
     image: "/assets/sigmaafrica.webp",
   },
-  {
-    id: 7,
-    category: "Branding",
-    title: "Portfolio Websites",
-    description:
-      "Designed and developed tailored portfolio sites for professionals, translating personal brands into polished, performant digital identities.",
-    tech: ["React", "Vite", "Tailwind"],
-    link: "https://mwangi-brian.netlify.app/",
-    image: "/assets/portfoliowebsite.webp",
-  },
 ];
 
 const Work: React.FC = () => {
+  const [filter, setFilter] = useState("All");
+
   return (
     <section id="work" className="py-24 lg:py-32 border-b border-border">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
@@ -87,17 +120,33 @@ const Work: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm text-muted max-w-sm leading-relaxed md:text-right">
-            Production systems across blockchain, governance, community, and
-            education.
+            Products and platforms I've helped build, and websites for
+            businesses and communities.
           </p>
         </div>
 
+        <div className="flex flex-wrap gap-2 mb-8">
+          {filters.map((f) => (
+            <button
+              key={f}
+              type="button"
+              aria-pressed={filter === f}
+              onClick={() => setFilter(f)}
+              className={`text-xs font-semibold px-4 py-2 rounded-lg border transition-colors ${filter === f ? "border-primary-orange text-primary-orange" : "border-border text-muted hover:text-accent"}`}
+            >
+              {f}
+            </button>
+          ))}
+        </div>
+
         {/* Project grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-px bg-border">
-          {projects.map((project) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+          {projects
+            .filter((p) => filter === "All" || p.kind === filter)
+            .map((project) => (
             <div
               key={project.id}
-              className="project-card bg-primary group flex flex-col"
+              className="project-card bg-primary border border-border rounded-lg overflow-hidden group flex flex-col"
             >
               {/* Thumbnail */}
               <div className="aspect-video overflow-hidden bg-surface">

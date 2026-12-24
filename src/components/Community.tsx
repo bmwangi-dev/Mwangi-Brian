@@ -11,9 +11,11 @@ const communityPhotos = [
 ];
 
 const highlights = [
+  "Lead Trainer at Ngong Road Children's Foundation — leading STEM and robotics training",
+  "Technical Mentor at Circular Innovation Hub — alongside building its workshop platform",
   "Mentor at Blockchain Centre Nairobi — guiding junior developers through blockchain architecture and professional practice",
   "Lead Developer & CTO at Sigma Africa Accelerate — directly mentored and managed junior developers on a live production stack",
-  "Combined mentorship footprint of 10+ developers across both roles, spanning code review, architecture decisions, and career guidance",
+  "Combined mentorship footprint of 10+ developers across the Blockchain Centre and Sigma Africa, spanning code review, architecture decisions, and career guidance",
   "Organised and facilitated workshops on React, Laravel, and web3 fundamentals",
 ];
 

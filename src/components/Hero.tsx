@@ -36,7 +36,10 @@ const Hero: React.FC = () => {
               <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none text-accent">
                 Software
                 <br />
-                <span className="text-primary-orange">Engineer.</span>
+                <span className="text-primary-orange">Engineer</span>
+                <span className="block text-3xl md:text-5xl mt-4">
+                  & STEM Trainer.
+                </span>
               </h1>
             </div>
 
@@ -46,9 +49,8 @@ const Hero: React.FC = () => {
               style={{ animationDelay: "0.15s", animationFillMode: "forwards" }}
             >
               <p className="text-lg md:text-xl text-muted leading-relaxed max-w-lg">
-                I build scalable backend systems, data-driven platforms, and
-                blockchain infrastructure, and I bring other developers along
-                for the journey
+                I build web platforms and websites, and I teach STEM and
+                robotics to the next generation of builders.
               </p>
             </div>
 
@@ -139,7 +141,7 @@ const Hero: React.FC = () => {
                   Mwangi Brian
                 </p>
                 <p className="text-xs text-muted mt-0.5">
-                  Software Engineer · Nairobi, Kenya
+                  Software Engineer & STEM Trainer · Nairobi
                 </p>
               </div>
             </div>

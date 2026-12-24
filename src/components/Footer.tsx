@@ -30,7 +30,15 @@ const Footer: React.FC = () => {
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/mwangi-brian-68732527b/"
+            href="https://gitlab.com/wambuimwangibrian"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-muted hover:text-accent transition-colors duration-200 text-xs font-medium"
+          >
+            GitLab
+          </a>
+          <a
+            href="https://www.linkedin.com/in/mwangi-brian-wambui/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted hover:text-accent transition-colors duration-200 text-xs font-medium"

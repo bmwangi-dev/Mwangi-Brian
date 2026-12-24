@@ -35,7 +35,7 @@ const About: React.FC = () => {
                   Software Engineer · Nairobi, Kenya
                 </p>
                 <p className="text-sm text-primary-orange mt-1 font-medium">
-                  Lido Nation Foundation
+                  Ngong Road Children's Foundation
                 </p>
               </div>
             </div>
@@ -72,13 +72,19 @@ const About: React.FC = () => {
               <p>
                 Currently at{" "}
                 <span className="text-accent font-medium">
+                  Ngong Road Children's Foundation
+                </span>
+                , I work on sponsor student portals, Salesforce integrations,
+                and donation payments, and lead STEM and robotics training.
+              </p>
+              <p>
+                At{" "}
+                <span className="text-accent font-medium">
                   Lido Nation Foundation
                 </span>
-                , I engineer data pipelines and explorer tools that make
-                Cardano's governance and funding ecosystem accessible to
-                thousands of users. I've shipped features across Catalyst
-                Explorer, 1694.io, and the Parameters Explorer — translating raw
-                blockchain data into decision-ready interfaces.
+                , I engineer data pipelines and explorer tools for Cardano's
+                governance and funding ecosystem, shipping features across
+                Catalyst Explorer, 1694.io, and the Parameters Explorer.
               </p>
               <p>
                 Beyond product work, I operate as a technical entity of my own —
@@ -94,7 +100,7 @@ const About: React.FC = () => {
             <div className="grid grid-cols-3 gap-6 mt-12 pt-10 border-t border-border">
               {[
                 { n: "10+", l: "Projects Shipped" },
-                { n: "25+", l: "Years of Practice" },
+                { n: "4+", l: "Years of Practice" },
                 { n: "12+", l: "Developers Mentored" },
               ].map((m) => (
                 <div key={m.l}>

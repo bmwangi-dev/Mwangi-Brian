@@ -5,6 +5,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
 import Work from './components/Work';
+import Stem from './components/Stem';
 import Experience from './components/Experience';
 import Community from './components/Community';
 import Contact from './components/Contact';
@@ -39,6 +40,7 @@ function App() {
             <Hero />
             <About />
             <Work />
+            <Stem />
             <Experience />
             <Skills />
             <Community />
